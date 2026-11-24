@@ -74,4 +74,17 @@ class ChannelsAndAuthTest extends TestCase
         $rpc('tools/call', ['name' => 'post_message', 'arguments' => ['channel' => 'generale', 'body' => 'Da MCP']])->assertOk();
         $this->assertDatabaseHas('messages', ['body' => 'Da MCP']);
     }
+
+    public function test_mcp_bearer_without_csrf_and_401_header(): void
+    {
+        $user = User::factory()->create();
+        $token = $user->createToken('mcp')->plainTextToken;
+        $init = ['jsonrpc' => '2.0', 'id' => 1, 'method' => 'initialize', 'params' => ['protocolVersion' => '2025-06-18', 'capabilities' => (object) [], 'clientInfo' => ['name' => 't', 'version' => '1']]];
+        // Origin dello stesso dominio (Sanctum stateful): prima rispondeva 419 CSRF token mismatch
+        $this->withHeaders(['Origin' => config('app.url'), 'Referer' => config('app.url').'/'])->withToken($token)
+            ->postJson('/api/mcp', $init)->assertOk()->assertJsonPath('result.serverInfo.name', 'acidtalk');
+        $this->app['auth']->forgetGuards();
+        $this->withHeaders(['Authorization' => ''])->postJson('/api/mcp', $init)->assertStatus(401)
+            ->assertHeader('WWW-Authenticate', 'Bearer realm="AcidTalk"')->assertJsonPath('error.code', -32001);
+    }
 }
