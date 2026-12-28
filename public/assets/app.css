@@ -70,6 +70,7 @@ svg.i.l{width:22px;height:22px}
 .sidebar{color:#fff;display:flex;flex-direction:column;min-height:0;background:var(--sidebar);border-right:1px solid rgba(255,255,255,.08)}
 .sb-head{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 10px 16px;height:var(--header-h);border-bottom:1px solid rgba(255,255,255,.1)}
 .sb-org{display:flex;align-items:center;gap:8px;font-weight:700;font-size:17px;letter-spacing:-.01em;min-width:0}
+.sb-logo{width:26px;height:26px;border-radius:6px;flex:none;box-shadow:0 0 0 1px rgba(255,255,255,.15)}
 .sb-org span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .sb-org .chev{opacity:.7}
 .sb-actions{display:flex;gap:2px}

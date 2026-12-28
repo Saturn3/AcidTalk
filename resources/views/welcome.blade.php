@@ -4,7 +4,7 @@
 @section('content')
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="/"><span class="logo" data-icon="bot" data-cls="s"></span>AcidTalk</a>
+    <a class="brand" href="/"><img class="logo" src="/favicon.svg" alt="" width="34" height="34">AcidTalk</a>
     <nav class="links" aria-label="Sezioni">
       <a href="#funzioni">Funzioni</a>
       <a href="#ai">Assistente AI</a>

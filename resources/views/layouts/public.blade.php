@@ -7,6 +7,9 @@
 <title>@yield('title', $org->name.' · AcidTalk')</title>
 <meta name="description" content="@yield('description', 'AcidTalk: la piattaforma di comunicazione aziendale di '.$org->name.' con canali, messaggi diretti, assistente AI e videochiamate.')">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#3F0E40">
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
 <script src="/assets/theme.js?v=2.1.0"></script>

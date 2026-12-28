@@ -7,7 +7,7 @@ use App\Models\Organization;
 /** Configurazione condivisa fra SPA web (bootstrap), app mobile e desktop (GET /api/config). */
 class ClientConfig
 {
-    public const VERSION = '2.6.1';
+    public const VERSION = '2.7.0';
 
     /** Risposta di GET /api/client-config (e del vecchio alias /api/config). */
     public static function response(): array

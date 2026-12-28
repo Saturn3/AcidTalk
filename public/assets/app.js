@@ -409,7 +409,7 @@ function renderSidebar() {
     <div class="${S.collapsed[key] ? 'hide' : ''}">${items.map(item).join('') || `<div class="sb-empty">Nessuna conversazione recente</div>`}${foot}</div>`;
   const sortBtn = `<button data-action="sbsort" title="Ordina canali: ${SB.sort === 'alpha' ? 'alfabetico' : 'per attività recente'}" aria-label="Ordinamento canali">${ic(SB.sort === 'alpha' ? 'sortAz' : 'clock', 's')}</button>`;
   const html = `
-    <div class="sb-head"><button class="sb-org" data-action="orgmenu" aria-haspopup="menu"><span>${esc(S.org.name || 'AcidTalk')}</span>${ic('chevD', 's chev')}</button>
+    <div class="sb-head"><button class="sb-org" data-action="orgmenu" aria-haspopup="menu"><img class="sb-logo" src="/favicon.svg" alt="" width="26" height="26"><span>${esc(S.org.name || 'AcidTalk')}</span>${ic('chevD', 's chev')}</button>
       <div class="sb-actions"><button class="sb-btn" data-action="newmsg" title="Nuovo messaggio" aria-label="Nuovo messaggio">${ic('edit')}</button></div></div>
     <button class="sb-search" data-action="search">${ic('search', 's')} Cerca in ${esc(S.org.name || 'AcidTalk')} <kbd>Ctrl K</kbd></button>
     <div class="sb-scroll">

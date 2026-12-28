@@ -3,7 +3,7 @@
 
 @section('content')
 <aside class="auth-side">
-  <a class="brand" href="/"><span class="logo" data-icon="bot" data-cls="s"></span>AcidTalk</a>
+  <a class="brand" href="/"><img class="logo" src="/favicon.svg" alt="" width="34" height="34">AcidTalk</a>
   <div>
     <h2>@yield('side-title', 'Lo spazio di lavoro di '.$org->name)</h2>
     <p>@yield('side-text', 'Canali, messaggi diretti, thread, allegati e un assistente AI sempre disponibile. Tutto sui server della tua organizzazione.')</p>
